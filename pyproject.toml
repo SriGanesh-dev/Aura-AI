@@ -10,17 +10,27 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+vision = [
     "torch>=2.1",
     "transformers>=4.40",
     "ultralytics>=8.2",
 ]
-
-[project.optional-dependencies]
 depth = ["numpy>=1.26"]
 test = ["pytest>=8.0"]
-
+ocr = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "paddleocr==3.8.0",
+    "paddlepaddle==3.3.0",
+    "opencv-python==4.10.0.84",
+    "numpy>=1.26",
+    "SpeechRecognition==3.19.0"
+]
 [tool.setuptools.packages.find]
-include = ["aura_vision*"]
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
+where = ["."]
+include = ["aura_vision*", "ocr_voice*"]
+exclude = ["ocr_voice_backup*", "ocr_voice.tests*"]
