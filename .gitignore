@@ -1,3 +1,5 @@
+
+ocr_voice/results/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -5,3 +7,6 @@ __pycache__/
 build/
 dist/
 *.egg-info/
+ocr_voice_backup/
+sample.wav
+sample_backup.wav

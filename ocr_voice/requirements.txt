@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+paddleocr==3.8.0
+paddlepaddle==3.3.0
+opencv-python==4.10.0.84
+Pillow
+numpy
+SpeechRecognition==3.19.0
